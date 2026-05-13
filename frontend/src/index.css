@@ -1,0 +1,9 @@
+/* 全局微调：原型样式在 fistula-*.css 中；此处仅保证根节点铺满 */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+}
